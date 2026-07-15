@@ -53,7 +53,8 @@ Smart-hotel-manager/
 ├─ vite.config.ts
 └─ firestore.rules
 ```
-
+## Project Albums
+<img width="1901" height="856" alt="image" src="https://github.com/user-attachments/assets/9ce062b2-09bd-488a-a4db-150239148b58" />
 ## 🎯 Target Beneficiaries
 
 - Small and medium hotel owners
